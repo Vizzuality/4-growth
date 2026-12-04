@@ -27,9 +27,6 @@ overrides:
   # second copy in the tree gets its own MetadataStorage singleton — decorators applied
   # to shared/ DTOs become invisible to validate(), which then passes silently.
   "nestjs-base-service>class-validator": "0.14.4"
-  # @aws-sdk/xml-builder ships vulnerable fast-xml-parser <5.7.0 (GHSA-8gc5-j5rx-235r)
-  # 5.8.0 also pulls fast-xml-builder >=1.2.0 fixing GHSA-5wm8-gmm8-39j9
-  "@aws-sdk/xml-builder>fast-xml-parser": "5.8.0"
   # next bundles postcss <8.5.18 (GHSA-r28c-9q8g-f849 — path traversal via sourceMappingURL disclosing arbitrary .map files)
   "next>postcss": "8.5.23"
   # ajv declares fast-uri ^3.0.1 but the lockfile holds 3.1.5 — SSRF via malformed IPv6
