@@ -11,6 +11,12 @@ auditConfig:
   ignoreGhsas:
     # Not reachable: we only import zod v3.
     - GHSA-mrhx-c7xc-m3w5
+    # Dev-only glob 10/13 and minimatch 9/10 (under @nestjs/cli and test-exclude) only see our own patterns, and no fix exists below glob 14 / minimatch 11.
+    - GHSA-3g3m-2fjr-6pw4
+    - GHSA-qxr8-q827-836c
+    - GHSA-c6wh-w8c3-cv3g
+    - GHSA-c859-jr93-m5j4
+    - GHSA-g3hv-75wg-m249
 
 overrides:
   # d3-color ReDoS GHSA-36jr-mh4h-2g58 — patched >=3.1.0. Blanket is required: the
